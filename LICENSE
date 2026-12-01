@@ -1,0 +1,58 @@
+SVGcinema desktop app
+Copyright (c) 2026 asafco83 (https://github.com/asafco83). All rights reserved.
+
+This repository holds the published installers and portable versions of the SVGcinema desktop app
+for Windows, macOS and Linux, and their release notes. The app, including its program files, code,
+design and documentation (the "Software"), is proprietary. It is not open source, and no license to
+it is granted except as written below. This repository contains no source code. Without the
+copyright holder's prior written permission you may not copy, modify, merge, publish, distribute,
+sublicense, sell or rent the Software or any part of it, decompile, disassemble or reverse engineer
+it (except where the law allows this despite this restriction), or create works based on it.
+
+What you may do:
+
+1. Download, install and use the app. You may download the Software from this repository or from
+   https://www.svgcinema.com/, install it, or run its portable version, on any number of computers
+   you use, to create, save and export animations. You may keep copies of the downloaded files for
+   that purpose, for example a portable version on a USB stick you use.
+
+2. Use your exported files. The files you export from SVGcinema (such as animated SVG files) are
+   yours to use, copy, distribute and sell for any purpose, including commercial purposes. This
+   includes the parts of the Software that SVGcinema puts into those files (the animation
+   player), as part of those files only.
+
+3. Use the external player. Exported files can rely on the SVGcinema player file
+   (cin-player.min.js, published as the npm package "svgcinema-player") instead of carrying the
+   player inside them. You may load that file from a public content delivery network such as
+   jsDelivr, and you may copy and host unmodified copies of it on your own servers, for the sole
+   purpose of playing files exported from SVGcinema. You may not modify it, or use or distribute
+   it for any other purpose.
+
+4. Point others to it. You may link to this repository, its releases and
+   https://www.svgcinema.com/. You may not host, mirror, repackage or redistribute the installers
+   or portable versions yourself, or bundle them with other software.
+
+5. View the repository. You may view this repository and fork it on GitHub as GitHub's Terms of
+   Service allow. That gives you no other rights to the Software.
+
+Changes, revocation and access. The copyright holder has the sole, unilateral and universal right,
+at any time, at their own discretion and without prior notice:
+- to modify, replace or add to these terms, which then apply from the time they are published
+  with the Software;
+- to suspend or revoke any permission given in these terms, for any person or for everyone;
+- to change, restrict, suspend or end access to the app, its downloads, the player file, the npm
+  package, this repository and any other part of the Software or of the services through which it
+  is published.
+Continuing to use the Software after a change means accepting the changed terms. No permission in
+these terms is irrevocable, and none limits these rights.
+
+Third-party components included with the Software (such as paper.js, the image and video encoders,
+the fonts and the desktop app's runtime libraries, listed in the app's third-party notices) remain
+under their own licenses.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+For any other use, contact the copyright holder through https://www.svgcinema.com/.
