@@ -23,6 +23,9 @@ That page lists the files of the newest release, each named with its version (`<
 Older versions are on the [Releases](https://github.com/asafco83/svgcinema-releases/releases) page.
 Each release also lists `SHA256SUMS.txt`, to check a download.
 
+The **Source code (zip)** and **Source code (tar.gz)** links that GitHub adds to every release are only this
+repository (this README and the licence), not SVGcinema's source code. You don't need them.
+
 ### The first start
 
 The downloads aren't signed with a paid certificate yet, so the system warns the first time:
