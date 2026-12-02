@@ -8,16 +8,19 @@ fully offline. This repository only holds the downloads and their release notes;
 
 ## Download
 
-The newest version is always on the [**Releases**](https://github.com/asafco83/svgcinema-releases/releases/latest)
-page. These links always download the newest version:
+### [**Download the newest version**](https://github.com/asafco83/svgcinema-releases/releases/latest)
 
-| System                                               | Installed                                                                                                                                  | Portable (no installing)                                                                                                                                 |
-| ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Windows** 10 and 11 (x64)                          | [SVGcinema-windows-x64-setup.exe](https://github.com/asafco83/svgcinema-releases/releases/latest/download/SVGcinema-windows-x64-setup.exe) | [SVGcinema-windows-x64-portable.zip](https://github.com/asafco83/svgcinema-releases/releases/latest/download/SVGcinema-windows-x64-portable.zip)         |
-| **macOS** 11 or later (Apple silicon and Intel)      | [SVGcinema-macos-universal.dmg](https://github.com/asafco83/svgcinema-releases/releases/latest/download/SVGcinema-macos-universal.dmg)     | [SVGcinema-macos-universal-portable.zip](https://github.com/asafco83/svgcinema-releases/releases/latest/download/SVGcinema-macos-universal-portable.zip) |
-| **Linux** (x64): Ubuntu 24.04+, Debian 13+, Mint 22+ | [SVGcinema-linux-x64.deb](https://github.com/asafco83/svgcinema-releases/releases/latest/download/SVGcinema-linux-x64.deb)                 | [SVGcinema-linux-x64.AppImage](https://github.com/asafco83/svgcinema-releases/releases/latest/download/SVGcinema-linux-x64.AppImage)                     |
-| **Linux** (x64): Fedora 40+, openSUSE…               | [SVGcinema-linux-x64.rpm](https://github.com/asafco83/svgcinema-releases/releases/latest/download/SVGcinema-linux-x64.rpm)                 | [SVGcinema-linux-x64-portable.tar.gz](https://github.com/asafco83/svgcinema-releases/releases/latest/download/SVGcinema-linux-x64-portable.tar.gz)       |
+That page lists the files of the newest release, each named with its version (`<version>` below, for example
+`1.1.0`). Pick the one for your system:
 
+| System                                               | Installed                                   | Portable (no installing)                           |
+| ---------------------------------------------------- | ------------------------------------------- | -------------------------------------------------- |
+| **Windows** 10 and 11 (x64)                          | `SVGcinema-<version>-windows-x64-setup.exe` | `SVGcinema-<version>-windows-x64-portable.zip`     |
+| **macOS** 11 or later (Apple silicon and Intel)      | `SVGcinema-<version>-macos-universal.dmg`   | `SVGcinema-<version>-macos-universal-portable.zip` |
+| **Linux** (x64): Ubuntu 24.04+, Debian 13+, Mint 22+ | `SVGcinema-<version>-linux-x64.deb`         | `SVGcinema-<version>-linux-x64.AppImage`           |
+| **Linux** (x64): Fedora 40+, openSUSE…               | `SVGcinema-<version>-linux-x64.rpm`         | `SVGcinema-<version>-linux-x64-portable.tar.gz`    |
+
+Older versions are on the [Releases](https://github.com/asafco83/svgcinema-releases/releases) page.
 Each release also lists `SHA256SUMS.txt`, to check a download.
 
 ### The first start
@@ -29,8 +32,8 @@ The downloads aren't signed with a paid certificate yet, so the system warns the
 - **macOS:** open the .dmg and drag SVGcinema to Applications. The first time, right-click (or Control-click) the
   app and choose **Open**, then **Open** again. (On macOS 15 and later: System Settings › Privacy & Security ›
   **Open Anyway**.)
-- **Linux:** install the .deb (`sudo apt install ./SVGcinema-linux-x64.deb`) or .rpm
-  (`sudo dnf install ./SVGcinema-linux-x64.rpm`). The AppImage runs as it is: `chmod +x SVGcinema-linux-x64.AppImage`,
+- **Linux:** install the .deb (`sudo apt install ./SVGcinema-<version>-linux-x64.deb`) or .rpm
+  (`sudo dnf install ./SVGcinema-<version>-linux-x64.rpm`). The AppImage runs as it is: `chmod +x SVGcinema-<version>-linux-x64.AppImage`,
   then run it. Linux needs a recent desktop: Ubuntu 24.04, Debian 13, Fedora 40 or newer.
 
 ### Installed or portable?
