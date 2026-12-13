@@ -74,15 +74,6 @@ own subscription. The MCP server is only in the desktop app, not in the editor o
 Works with Claude Desktop, Claude Code, the ChatGPT desktop app and Codex, the Gemini CLI, Grok Build, Cursor,
 VS Code with GitHub Copilot, and any app that speaks MCP.
 
-- **Any AI app, on any computer** (it finds SVGcinema by itself; needs Node.js):
-
-  ```json
-  { "mcpServers": { "svgcinema": { "command": "npx", "args": ["-y", "svgcinema-mcp"] } } }
-  ```
-
-  Claude Desktop in one click: open
-  [svgcinema.mcpb](https://github.com/asafco83/svgcinema-releases/releases/download/mcp-v1.0.1/svgcinema.mcpb).
-  Also in the [MCP Registry](https://registry.modelcontextprotocol.io/) as `io.github.asafco83/svgcinema`.
 - **Endpoint:** `http://127.0.0.1:39270/mcp` (HTTP transport; another port when it's taken). It answers only this computer, and turns away web
   pages, so web chats can't connect.
 - **Claude Code:**
@@ -97,8 +88,19 @@ VS Code with GitHub Copilot, and any app that speaks MCP.
   { "mcpServers": { "svgcinema": { "command": "svgcinema", "args": ["--mcp"] } } }
   ```
 
+  Or in one click, with no settings and no Node.js: open
+  [svgcinema.mcpb](https://github.com/asafco83/svgcinema-releases/releases/download/mcp-v1.0.1/svgcinema.mcpb),
+  SVGcinema's Claude extension.
+
 - **Other apps:** in SVGcinema, open the Agent panel › **Local MCP server**. It shows the setting for each AI app,
   with the full path on your computer.
+- **Optional, with Node.js:** the same line on any computer (it finds SVGcinema by itself):
+
+  ```json
+  { "mcpServers": { "svgcinema": { "command": "npx", "args": ["-y", "svgcinema-mcp"] } } }
+  ```
+
+  Also in the [MCP Registry](https://registry.modelcontextprotocol.io/) as `io.github.asafco83/svgcinema`.
 
 SVGcinema starts by itself when the AI app first uses it. Each step shows in the Agent panel, and a whole session is
 one undo step.
