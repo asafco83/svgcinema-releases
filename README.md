@@ -65,6 +65,50 @@ Everything the editor on svgcinema.com does, plus:
 - **Update check.** Once a day the app checks whether a newer version is out, and offers to download it
   (Help › Check for updates… to check yourself; you can turn the daily check off there).
 
+## MCP server: let your AI app animate
+
+The desktop app has a **local MCP server** built in, so the AI app you already use can draw, keyframe, morph, rig
+and export in SVGcinema, as real layers you can keep editing. No API key is needed in SVGcinema: the AI app uses its
+own subscription. The MCP server is only in the desktop app, not in the editor on svgcinema.com.
+
+Works with Claude Desktop, Claude Code, the ChatGPT desktop app and Codex, the Gemini CLI, Grok Build, Cursor,
+VS Code with GitHub Copilot, and any app that speaks MCP.
+
+- **Endpoint:** `http://127.0.0.1:39270/mcp` (HTTP transport). It answers only this computer, and turns away web
+  pages, so web chats can't connect.
+- **Claude Code:**
+
+  ```
+  claude mcp add --scope user --transport http svgcinema http://127.0.0.1:39270/mcp
+  ```
+
+- **Claude Desktop** (`claude_desktop_config.json`):
+
+  ```json
+  { "mcpServers": { "svgcinema": { "command": "svgcinema", "args": ["--mcp"] } } }
+  ```
+
+- **Other apps:** in SVGcinema, open the Agent panel › **Local MCP server**. It shows the setting for each AI app,
+  with the full path on your computer.
+
+SVGcinema starts by itself when the AI app first uses it. Each step shows in the Agent panel, and a whole session is
+one undo step.
+
+**Tools (60+):**
+
+| Group               | Tools                                                                                       |
+| ------------------- | ------------------------------------------------------------------------------------------- |
+| Look                | `get_scene`, `get_layer`, `list_presets`, `list_assets`, `snapshot`, `seek`                 |
+| Draw                | `add_shape`, `import_svg`, `generate_vector`, `generate_image`, `place_image`, `boolean`, `path_op` |
+| Arrange and style   | `update_layer`, `group`, `reorder`, `make_mask`, `make_symbol`, `add_filter`, `delete` (asks first) |
+| Animate             | `set_keyframes`, `apply_preset`, `set_modifier`, `offset_animation`, `set_marker`           |
+| Rig                 | `add_bone`, `pose_bone`, `bind_to_bone`, `add_pins`, `pose_pin`, `set_mesh`                 |
+| Sound               | `add_clip`, `update_clip`, `split_clip`, `set_volume_keys`                                  |
+| Interactive         | `set_state`, `set_flow`, `set_theme`, `set_token`                                           |
+| Project and export  | `set_document`, `set_export`, `open_export`                                                 |
+
+More on the [agent page](https://www.svgcinema.com/agent/#mcp).
+
 ## Privacy
 
 The app has no account and counts nothing. Your projects stay on your computer. The only thing it reads from the
