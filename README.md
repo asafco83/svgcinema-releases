@@ -74,7 +74,16 @@ own subscription. The MCP server is only in the desktop app, not in the editor o
 Works with Claude Desktop, Claude Code, the ChatGPT desktop app and Codex, the Gemini CLI, Grok Build, Cursor,
 VS Code with GitHub Copilot, and any app that speaks MCP.
 
-- **Endpoint:** `http://127.0.0.1:39270/mcp` (HTTP transport). It answers only this computer, and turns away web
+- **Any AI app, on any computer** (it finds SVGcinema by itself; needs Node.js):
+
+  ```json
+  { "mcpServers": { "svgcinema": { "command": "npx", "args": ["-y", "svgcinema-mcp"] } } }
+  ```
+
+  Claude Desktop in one click: open
+  [svgcinema.mcpb](https://github.com/asafco83/svgcinema-releases/releases/download/mcp-v1.0.1/svgcinema.mcpb).
+  Also in the [MCP Registry](https://registry.modelcontextprotocol.io/) as `io.github.asafco83/svgcinema`.
+- **Endpoint:** `http://127.0.0.1:39270/mcp` (HTTP transport; another port when it's taken). It answers only this computer, and turns away web
   pages, so web chats can't connect.
 - **Claude Code:**
 
