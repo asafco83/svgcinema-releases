@@ -89,7 +89,7 @@ VS Code with GitHub Copilot, and any app that speaks MCP.
   ```
 
   Or in one click, with no settings and no Node.js: open
-  [svgcinema.mcpb](https://github.com/asafco83/svgcinema-releases/releases/download/mcp-v1.0.1/svgcinema.mcpb),
+  [svgcinema.mcpb](https://github.com/asafco83/svgcinema-releases/releases/download/mcp-v1.0.2/svgcinema.mcpb),
   SVGcinema's Claude extension.
 
 - **Other apps:** in SVGcinema, open the Agent panel › **Local MCP server**. It shows the setting for each AI app,
